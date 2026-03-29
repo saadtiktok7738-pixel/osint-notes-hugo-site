@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "OSINT for Beginners"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Course notes for tracing where a photo came from, using public tools and clear ethics."
